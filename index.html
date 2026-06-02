@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Kairav Bhaiya ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgm" src="bgm.mp3" loop></audio>
+
+<button id="musicBtn" onclick="toggleMusic()">
+🔊 Play Music
+</button>
+
+<!-- =========================
+LOCK SCREEN
+========================= -->
+
+<section class="section active" id="lock">
+
+<div class="container">
+
+<h1>🎂 Birthday Countdown 🎂</h1>
+
+<h2 class="subtitle">
+For Kairav Bhaiya ❤️
+</h2>
+
+<p class="welcome">
+A birthday surprise from your sister awaits...
+</p>
+
+<div id="timer" class="timer">
+Loading...
+</div>
+
+<input
+id="pass"
+type="password"
+placeholder="Enter the special words">
+
+<button onclick="unlock()">
+Open Gift 🎁
+</button>
+
+<p id="error" class="small"></p>
+
+</div>
+
+</section>
+
+<!-- =========================
+PAGE 1
+========================= -->
+
+<section class="section" id="page1">
+
+<div class="container">
+
+<h1>The Brother I Found ❤️</h1>
+
+<img src="pic1.png" class="photo">
+
+<p class="letter">
+Happy Birthday, Bhai! 🎉❤️
+
+Who would've thought that two random people meeting online would end up becoming brother and sister? Life is weird like that. 😂
+
+Somewhere along the way, you became the elder brother I always needed—annoying, protective, supportive, and always ready with advice (whether I asked for it or not 😌).
+
+Thank you for being there through so many conversations, laughs, and random moments. Distance doesn't really matter when someone feels like family, and you've truly become family to me.
+
+Also, on your birthday, I promise not to make any Gujarati jokes... okay, maybe just one. 😏 Don't spend all your birthday calculating discounts and saving money!
+
+Jokes apart, I'm really grateful to have you in my life. Wishing you all the happiness, success, good health, and endless reasons to smile.
+
+Happy Birthday, bhai. Stay awesome and don't get too old. ❤️🎂
+</p>
+
+<button onclick="nextPage(2)">
+Turn The Page ➤
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================
+PAGE 2
+========================= -->
+
+<section class="section" id="page2">
+
+<div class="container">
+
+<h1>The Hospital Story 😂</h1>
+
+<img src="pic2.png" class="photo">
+
+<p class="letter">
+Happy Birthday, Bhai! 🎉❤️
+
+Who knew that one hospital visit would lead to me gaining an elder brother? 😂
+
+Still can't believe how many times I asked, "Itni kyun daru pee thi?" when you hadn't even touched a drop. 😭
+
+Thank you for being the brother I never had, for always being there, and for putting up with my nonsense. Distance may say Canada, but family is family. ❤️
+
+Now go enjoy your birthday, old man. 🎂😂
+</p>
+
+<button onclick="nextPage(3)">
+Turn The Page ➤
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================
+PAGE 3
+========================= -->
+
+<section class="section" id="page3">
+
+<div class="container">
+
+<h1>The Plot Twists 😭😂</h1>
+
+<img src="pic3.png" class="photo">
+
+<p class="letter">
+Happy Birthday, Bhai! 🎉❤️
+
+One thing I've learned from knowing you is that you're a great person... but your decision-making skills sometimes deserve their own investigation. 😂
+
+You told me the whole ex story, and there I was, trying to be supportive, appreciating her for your sake while internally preparing for battle. 🤧
+
+And then, after all that, you went to meet her again. At that moment, I realized I'm not your elder sister, your younger sister, or even your advisor—I'm just a spectator watching the plot twists. 😭😂
+
+Jokes apart, I'm really grateful for you. Thank you for being the brother I never had and for always making life a little more interesting.
+
+Happy Birthday, bhai. May this year bring fewer plot twists and more happiness. ❤️🎂
+</p>
+
+<button onclick="nextPage(4)">
+Turn The Page ➤
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================
+PAGE 4
+========================= -->
+
+<section class="section" id="page4">
+
+<div class="container">
+
+<h1>The Best Listener ❤️</h1>
+
+<img src="pic4.png" class="photo">
+
+<p class="letter">
+Happy Birthday, Bhai! 🎉❤️
+
+One of my favorite things about you is that no matter how busy life gets, you still call me during work, after work, and somehow manage to listen to all my bak bak without ever telling me to shut up. 😂
+
+I genuinely don't know how you've survived hours of my random stories, complaints, overthinking, and nonsense, but you do it every single time without judging me.
+
+Thank you for being the kind of brother who listens, understands, and makes me feel heard, even from thousands of miles away.
+
+You're one of the few people I can be completely myself around, and that means more than you know.
+
+Happy Birthday to the best listener, the best brother, and the poor guy who has to hear all my bak bak. ❤️🎂😂
+</p>
+
+<button onclick="nextPage(5)">
+Turn The Page ➤
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================
+PAGE 5
+========================= -->
+
+<section class="section" id="page5">
+
+<div class="container">
+
+<h1>The Brother I Chose ❤️</h1>
+
+<img src="pic5.png" class="photo">
+
+<p class="letter">
+Happy Birthday, Bhaiya! 🎉❤️
+
+You know what's funny? I always wanted an elder brother, and then one day you told me that you always wanted a sister.
+
+A normal person would have thought, "Aww, that's sweet." Me? I basically said, "Perfect. Congratulations. You have a sister now." 😂
+
+And honestly, one of my favorite things is being able to call you Bhaiya. It sounds so natural now that it's hard to believe there was a time when we were just strangers on the internet.
+
+Thank you for accepting the role I very lovingly and forcefully assigned to you. 😌❤️
+
+Happy Birthday to the brother I always wished for and the brother who had absolutely no choice in the matter. 😂🎂
+</p>
+
+<button onclick="nextPage(6)">
+Turn The Page ➤
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================
+PAGE 6
+========================= -->
+
+<section class="section" id="page6">
+
+<div class="container">
+
+<h1>Family Beyond Distance ❤️</h1>
+
+<img src="pic6.png" class="photo">
+
+<p class="letter">
+Happy Birthday, Bhaiya ❤️
+
+I don't think you'll ever fully understand how much you mean to me.
+
+I always wished for an elder brother, and somehow life brought me you. What started as two strangers talking online became one of the most precious relationships in my life.
+
+Thank you for every call, every conversation, every time you listened to my endless bak bak, and every time you made me feel heard without ever judging me.
+
+The day you told me you always wanted a sister, something just clicked. Since then, calling you Bhaiya has felt so natural, like you were always meant to be my brother.
+
+And today, on your birthday, I just want to say thank you. Thank you for existing. Thank you for being you. Thank you for coming into my life when I didn't even know I needed a brother.
+
+No matter how many miles separate us, you'll always be family to me.
+
+Happy Birthday, Bhaiya. ❤️✨
+</p>
+
+<button onclick="nextPage(7)">
+Turn The Page ➤
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================
+PAGE 7
+========================= -->
+
+<section class="section" id="page7">
+
+<div class="container">
+
+<h1>A Final Letter ❤️</h1>
+
+<img src="pic7.png" class="photo">
+
+<p class="letter">
+Happy Birthday, Bhaiya ❤️
+
+Honestly, I don't really know how to end this.
+
+Every page before this already says what I wanted to say, but I still feel like there's so much left.
+
+It's funny how life works sometimes.
+
+Two random strangers meet online, talk for a while, and somehow end up becoming brother and sister. If someone had told me that before, I probably would've laughed and said they're watching too many movies. 😂
+
+But here we are.
+
+Thank you for every conversation, every call, every time you listened to my bak bak, every piece of advice, every laugh, and every moment that made me feel like I had an elder brother.
+
+Thank you for being protective when I needed it, patient when I was being impossible, and supportive even when I was overthinking absolutely everything.
+
+No matter how many miles separate us, you'll always be my Bhaiya.
+
+And yes, before you say it, you're still old. 😌😂
+
+I hope this year brings you happiness, success, good health, peace of mind, and lots of reasons to smile.
+
+Take care of yourself, enjoy your day, and please try not to make any questionable life decisions that I'll have to hear about later. 😭😂
+
+Happy Birthday once again, Bhaiya. ❤️🎂✨
+</p>
+
+<div class="signature">
+
+<p>
+With all our love and best wishes ❤️
+</p>
+
+<p>Aruu & Aruu's Wife - Kevin (Boyfriend) </p>
+
+
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
